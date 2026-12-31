@@ -1,6 +1,6 @@
 module github.com/sunbankio/permission
 
-go 1.23.4
+go 1.25.0
 
 require github.com/zeromicro/go-zero/tools/goctl v1.7.7
 
@@ -14,5 +14,5 @@ require (
 	github.com/zeromicro/antlr v0.0.1 // indirect
 	github.com/zeromicro/go-zero v1.8.0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
